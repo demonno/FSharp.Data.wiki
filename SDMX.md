@@ -1,0 +1,1 @@
+Notes links and some details about the SDMX standard.
