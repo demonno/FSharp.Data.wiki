@@ -70,7 +70,6 @@ http://www.imf.org/external/index.htm
 
 ## Tools
 
-## SDMX OOP clients
 * [sdmx-rest4js](https://github.com/sosna/sdmx-rest4js)
 * [sdmxjsonlib](https://github.com/airosa/sdmxjsonlib)
 * SMDX Desktop client on Java - https://github.com/amattioc/SDMX/wiki/SDMX-Connector-library-for-JAVA
@@ -80,6 +79,6 @@ http://www.imf.org/external/index.htm
 * Query builder tool - Helps understanding how query is constructed - https://apiportal.uis.unesco.org/query-builder
 
 
-### Other
+## Other
 
 * https://webgate.ec.europa.eu/fpfis/mwikis/sdmx/index.php/SDMX_DSD_availability
