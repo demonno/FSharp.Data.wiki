@@ -74,7 +74,7 @@ http://www.imf.org/external/index.htm
 * [sdmxjsonlib](https://github.com/airosa/sdmxjsonlib)
 * SMDX client (Java) - https://github.com/amattioc/SDMX/wiki/SDMX-Connector-library-for-JAVA
 * Xml 
-  * as table - https://www.luxonsoftware.com/xmlviewer/viewxmlByUrl
+  * as table - https://www.luxonsoftware.com/xmlviewer
   * as tree  - http://countwordsfree.com/xmlviewer
 * Query builder tool - Helps understanding how query is constructed - https://apiportal.uis.unesco.org/query-builder
 
