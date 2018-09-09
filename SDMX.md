@@ -72,7 +72,7 @@ http://www.imf.org/external/index.htm
 
 * [sdmx-rest4js](https://github.com/sosna/sdmx-rest4js)
 * [sdmxjsonlib](https://github.com/airosa/sdmxjsonlib)
-* SMDX Desktop client on Java - https://github.com/amattioc/SDMX/wiki/SDMX-Connector-library-for-JAVA
+* SMDX client (Java) - https://github.com/amattioc/SDMX/wiki/SDMX-Connector-library-for-JAVA
 * Xml 
   * as table - https://www.luxonsoftware.com/xmlviewer/viewxmlByUrl
   * as tree  - http://countwordsfree.com/xmlviewer
