@@ -33,8 +33,8 @@ The main focus is on SDMX RESTful API, data formats, example implementations, re
 ### Spesific Implementation
 
 * [ecb](https://www.ecb.europa.eu/)
- * [ECB SDMX 2.1 RESTful web service](https://sdw-wsrest.ecb.europa.eu/help/)
- * [SDMX – statistical data exchange model](https://www.ecb.europa.eu/stats/ecb_statistics/co-operation_and_standards/sdmx/html/index.en.html)
+  * [ECB SDMX 2.1 RESTful web service](https://sdw-wsrest.ecb.europa.eu/help/)
+  * [SDMX – statistical data exchange model](https://www.ecb.europa.eu/stats/ecb_statistics/co-operation_and_standards/sdmx/html/index.en.html)
 * [oecd.org](oecd.org) !!NOTE!! not 100% standart comllinant 
   * [API](https://data.oecd.org/api/)
   * [API documentation](https://data.oecd.org/api/sdmx-ml-documentation/)
@@ -55,7 +55,7 @@ http://www.imf.org/external/index.htm
   * [Database user guide](http://andmebaas.stat.ee/Content/themes/SE/static/help/WBOS%20User%20Guide%20(EN).PDF)
   * [Database API user guide](https://www.stat.ee/public/andmebaas/API-instructions.pdf)
 * [IMF](www.imf.org)
- * http://www.imf.org/external/index.htm
+  * http://www.imf.org/external/index.htm
 * [unesco.org](unesco.org)
   * [Data API developer portal](https://apiportal.uis.unesco.org/getting-started)
 
