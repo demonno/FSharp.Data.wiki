@@ -11,7 +11,7 @@ The main focus is on SDMX RESTful API, data formats, example implementations, re
 * `2.1` supports both [JSON](https://github.com/sdmx-twg/sdmx-json/tree/master) and XML
   * JSON data format is under 2nd public review [Pull Request](https://github.com/sdmx-twg/sdmx-json/pull/58)
 * Technical work related to SDMX RESTful API is going here https://github.com/sdmx-twg/sdmx-rest
-  * A [cheat sheet](v2_1/ws/rest/docs/rest_cheat_sheet.pdf?raw=true) for the SDMX Restful API.
+  * A [cheat sheet](https://github.com/sdmx-twg/sdmx-rest/blob/master/v2_1/ws/rest/docs/rest_cheat_sheet.pdf?raw=true) for the SDMX Restful API.
   * A [tutorial](https://github.com/sdmx-twg/sdmx-rest/wiki) including a collection of tips and tricks for data providers and consumers.
 * [SDMX 2.1 User Guide](https://sdmx.org/wp-content/uploads/SDMX_2-1_User_Guide_draft_0-1.pdf)
   * 6. Data and Structure Query
