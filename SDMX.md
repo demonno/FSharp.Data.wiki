@@ -30,7 +30,7 @@ The main focus is on SDMX RESTful API, data formats, example implementations, re
 * [Metadatatechnology - What is SDMX ?](https://metadatatechnology.com/about-sdmx.php)
 * [SDMX Data Queries: How To](https://github.com/amattioc/SDMX/wiki/SDMX-Data-Queries:-HowTo)
 
-### Spesific Implementation
+### Spesific Implementations
 
 * [ecb](https://www.ecb.europa.eu/)
   * [ECB SDMX 2.1 RESTful web service](https://sdw-wsrest.ecb.europa.eu/help/)
@@ -60,7 +60,7 @@ http://www.imf.org/external/index.htm
   * [Data API developer portal](https://apiportal.uis.unesco.org/getting-started)
 
 
-## SDMX - Example APIs
+## SDMX - Databases - API entrypoints
 
 * ecb - 
 * unesco - 
