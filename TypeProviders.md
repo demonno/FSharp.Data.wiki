@@ -14,7 +14,7 @@
 
 ## Published Document
 
-* https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/information-rich-themes-v4.pdf
+* [Strongly-Typed Language Support for InternetScale Information Sources.pdf](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/information-rich-themes-v4.pdf)
 
 ## Useful resources & Tutorials
 
