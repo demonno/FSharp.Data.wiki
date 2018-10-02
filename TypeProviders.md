@@ -111,14 +111,22 @@ do this.AddNamespace(ns, [ ...ProvTy ])
 
 ```
 
+```f#
+t.AddMember
+t.AddMembers
+t.AddMembersDelayed
+t.AddXmlDocDelayed
+```
+
+
 
 ```f#
 let wsEntryPoint = serviceUrl
-        // Structural metadata queries:
-        // https://ws-entry-point/resource/agencyID/resourceID/version/itemID?queryStringParameters
-        // https://api.worldbank.org/v2/sdmx/rest/dataflow/all/all/latest/  WorldBank Dataflows
-        let dataflowsResource = "dataflow"
-        let defaultAgencyID = "all"
-        let defaultResourceID = "all"
-        let defaultVersion = "latest"
+// Structural metadata queries:
+// https://ws-entry-point/resource/agencyID/resourceID/version/itemID?queryStringParameters
+// https://api.worldbank.org/v2/sdmx/rest/dataflow/all/all/latest/  WorldBank Dataflows
+let dataflowsResource = "dataflow"
+let defaultAgencyID = "all"
+let defaultResourceID = "all"
+let defaultVersion = "latest"
 ```
