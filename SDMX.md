@@ -18,6 +18,7 @@ The main focus is on SDMX RESTful API, data formats, example implementations, re
   * 6. Data and Structure Query
 * [SDMX Global Registry](https://registry.sdmx.org/FusionRegistry/rest-get.html)
 * [SDMX Roadmap and goals](https://sdmx.org/wp-content/uploads/SDMX_roadmap2020_FINAL.pdf)
+* [SDMX Eurostat explanation](https://ec.europa.eu/eurostat/web/sdmx-web-services/sdmx)
 
 
 ## SDMX JSON Specs
